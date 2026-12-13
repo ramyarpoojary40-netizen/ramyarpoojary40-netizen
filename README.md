@@ -29,15 +29,15 @@ Hi, I'm Ramya! 👋
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-###📂MY Projects
+📂MY Projects
 
 **1 Bus Pass Management System**
- - A web-based Bus Pass Management System that allows students and passengers to apply for bus passes online.
-  -Enables administrators to manage applications, verify user details, approve or reject requests, and manage bus pass records efficiently.
+- A web-based Bus Pass Management System that allows students and passengers to apply for bus passes online.
+- Enables administrators to manage applications, verify user details, approve or reject requests, and manage bus pass records efficiently.
 
 **2 Expense Tracker**
-  -A simple web application to track and manage daily expenses.
-  -Technologies:HTML,CSS,JavaScript.
+-A simple web application to track and manage daily expenses.
+-Technologies:HTML,CSS,JavaScript.
 
 🎯 Currently Learning
 
