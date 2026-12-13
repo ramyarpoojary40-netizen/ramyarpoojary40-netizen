@@ -41,11 +41,21 @@ Hi, I'm Ramya! 👋
 - A simple web application to track and manage daily expenses.
 - Technologies:HTML,CSS,JavaScript.
 
+🔗[view project](https://github.com/ramyarpoojary40-netizen/Expense_Tracker)
+
 🎯 Currently Learning
 
 - Java Programming
 - Cybersecurity
 - Data Structures and Algorithms
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ramyarpoojary40-netizen&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ramyarpoojary40-netizen&layout=compact&theme=tokyonight)
 
 📫 Connect with Me
 
