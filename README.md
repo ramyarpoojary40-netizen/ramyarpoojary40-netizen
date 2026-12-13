@@ -31,11 +31,11 @@ Hi, I'm Ramya! 👋
 
 ###📂MY Projects
 
-**1 Bus Pass Management System
+**1 Bus Pass Management System**
  - A web-based Bus Pass Management System that allows students and passengers to apply for bus passes online.
   -Enables administrators to manage applications, verify user details, approve or reject requests, and manage bus pass records efficiently.
 
-**2 Expense Tracker
+**2 Expense Tracker**
   -A simple web application to track and manage daily expenses.
   -Technologies:HTML,CSS,JavaScript.
 
