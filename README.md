@@ -36,9 +36,8 @@ Hi, I'm Ramya! 👋
 - Enables administrators to manage applications, verify user details, approve or reject requests, and manage bus pass records efficiently.
 
 **2 Expense Tracker**
-
--A simple web application to track and manage daily expenses.
--Technologies:HTML,CSS,JavaScript.
+- A simple web application to track and manage daily expenses.
+- Technologies:HTML,CSS,JavaScript.
 
 🎯 Currently Learning
 
